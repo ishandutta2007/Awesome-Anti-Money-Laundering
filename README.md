@@ -48,6 +48,7 @@ The table below lists top enterprise Anti-Money Laundering platforms ranked by *
 | **8** | **[Napier AI](https://www.napier.ai/)** | **$12,000+/yr** (Custom contract base) | ❌ **No Free Trial** (Enterprise Demo on request) | 💼 **~$50M–$75M Valuation** (£45M Growth Equity round) | Intelligent compliance platform, AI typology rules, client lifecycle management (CLM). |
 | **9** | **[Flagright](https://www.flagright.com/)** | **$500/month** (Base tier for fintechs) | 🎁 **First Year Free** (Eligible early-stage fintech startup program) | 🌱 **~$15M–$30M Valuation** (Seed Funding: **$4.3M**) | Real-time transaction monitoring API, automated customer risk scoring, no-code AML rules engine. |
 | **10** | **[Sanction Scanner](https://www.sanctionscanner.com/)** | **$150/month** (Pay-per-query package bundles) | ❌ **No Free Trial** (Live Product Demo on request) | 🏢 **~$10M–$15M Valuation** (Estimated ARR: **$2.8M**) | Watchlist lookup API, PEP check software, real-time payment screening for SMBs and fintechs. |
+| **11** | **[secuveri](https://secuveri.com)** | **CHF 1.19 per KYC + AML check** (pay per use, no minimum) | 🎁 **50 free verifications every month** + free sandbox | 🌱 **Early stage** (Swiss GmbH, founded 2026) | Swiss identity verification and KYC/AML API: sanctions and PEP screening, ID document checks with NFC chip reading, selfie liveness and face match; EU hosting (Vienna). |
 
 ---
 
